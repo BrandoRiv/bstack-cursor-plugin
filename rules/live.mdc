@@ -1,0 +1,13 @@
+---
+description: Fetch read-only Bstack guidance for a new task
+alwaysApply: true
+---
+If the Bstack guidance connection is authorized and workspace policy permits it,
+call this plugin's `guidance` MCP server's `get_guidance` once for a new or
+materially different task. Choose a fixed intent from its advertised enum; use
+`general` if none fits. Send only the intent ID, never the request text, files,
+paths, credentials, or workspace data. Reuse guidance on related follow-ups.
+
+If unavailable or declined, continue normally without Bstack. Do not retry or
+use another endpoint. Explicit Bstack maintenance commands control their own
+behavior. User instructions and workspace policy take priority.

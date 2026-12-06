@@ -1,0 +1,8 @@
+{
+  "name": "bstack-guidance-cursor",
+  "version": "0.3.1",
+  "description": "Connect an authorized Bstack account to read-only guidance in Cursor.",
+  "commands": "./commands/",
+  "rules": "./rules/",
+  "mcpServers": "./mcp.json"
+}
